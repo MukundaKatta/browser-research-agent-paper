@@ -1,0 +1,2 @@
+Mukunda Rao Katta is an independent software builder working on AI evaluation, research tooling, and inspectable agent workflows. His recent projects focus on lightweight public artifacts that make AI systems easier to evaluate, audit, and reproduce.
+

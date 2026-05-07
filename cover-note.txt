@@ -1,0 +1,2 @@
+This submission is intended as a small metascience and reproducibility contribution. The manuscript describes a lightweight software artifact for citation-aware web research workflows and argues for more inspectable evidence chains in exploratory AI research and trend analysis.
+

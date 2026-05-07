@@ -1,0 +1,19 @@
+{
+  "title": "Citation Traceability for Web-Native AI Research Workflows",
+  "author": {
+    "name": "Mukunda Rao Katta",
+    "email": "mukunda.vjcs6@gmail.com",
+    "affiliation": "Independent Researcher"
+  },
+  "platform_target": "MetaArXiv",
+  "resource_type": "Preprint",
+  "selected_subject": "Social and Behavioral Sciences",
+  "status": "Resubmitted to MetaArXiv on OSF Preprints and pending moderator review",
+  "focus": [
+    "research transparency",
+    "reproducibility",
+    "citation traceability",
+    "evidence synthesis"
+  ],
+  "source_repo": "browser-research-agent"
+}
